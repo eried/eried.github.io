@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>S3XY OBD Apps - S3XY CAN View and S3XY CAN Hunt</title>
+    <meta name="description" content="Two apps for the S3XY OBD WiFi gateway: a live Tesla CAN bus dashboard and a CAN signal discovery tool.">
+    <style>
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; max-width: 800px; margin: 0 auto; padding: 20px; line-height: 1.6; color: #333; }
+        h1 { color: #1a1a1a; margin-bottom: 0.2em; }
+        .lead { color: #555; margin-top: 0; }
+        .app { display: flex; gap: 20px; align-items: flex-start; border: 1px solid #e3e3e3; border-radius: 12px; padding: 20px; margin: 24px 0; }
+        .app img { width: 96px; height: 96px; border-radius: 22px; flex: none; }
+        .app h2 { margin: 0 0 0.3em; color: #1a1a1a; }
+        .app p { margin: 0.4em 0; }
+        .app ul { margin: 0.4em 0; padding-left: 1.2em; }
+        .stores { margin-top: 0.8em; }
+        .stores a { display: inline-block; margin: 4px 8px 4px 0; padding: 6px 14px; border-radius: 8px; background: #1a1a1a; color: #fff; text-decoration: none; font-size: 0.95em; }
+        .stores span { display: inline-block; margin: 4px 8px 4px 0; padding: 6px 14px; border-radius: 8px; background: #eee; color: #666; font-size: 0.95em; }
+        h3 { color: #444; margin-top: 1.5em; }
+        footer { margin-top: 2em; color: #666; font-size: 0.9em; }
+        @media (max-width: 520px) { .app { flex-direction: column; } }
+    </style>
+</head>
+<body>
+    <h1>S3XY OBD Apps</h1>
+    <p class="lead">Two apps for the S3XY OBD WiFi gateway, an ESP32-based adapter for your Tesla's OBD-II port.</p>
+
+    <div class="app">
+        <img src="view-icon.png" alt="S3XY CAN View icon">
+        <div>
+            <h2>S3XY CAN View</h2>
+            <p>A live dashboard for your Tesla's CAN bus.</p>
+            <ul>
+                <li>Speed dial, steering angle and vehicle alerts</li>
+                <li>Battery cell voltages in a visual grid</li>
+                <li>Searchable list of every decoded signal, with CSV export</li>
+                <li>Connection statistics, VIN decoding and GPS position</li>
+            </ul>
+            <div class="stores">
+                <a href="https://play.google.com/store/apps/details?id=com.eried.candashboard">Google Play</a>
+                <span>App Store: coming soon</span>
+            </div>
+        </div>
+    </div>
+
+    <div class="app">
+        <img src="hunt-icon.png" alt="S3XY CAN Hunt icon">
+        <div>
+            <h2>S3XY CAN Hunt</h2>
+            <p>Find unknown CAN signals: take a snapshot, do something in the car, and see exactly what changed.</p>
+            <ul>
+                <li>Snapshot and compare against live data</li>
+                <li>Raw and decoded values updating live</li>
+                <li>Filter by CAN ID, name or value</li>
+                <li>Save or share findings as CSV</li>
+            </ul>
+            <div class="stores">
+                <a href="https://play.google.com/store/apps/details?id=com.eried.candiscover">Google Play</a>
+                <span>App Store: coming soon</span>
+            </div>
+        </div>
+    </div>
+
+    <h3>No adapter yet?</h3>
+    <p>Both apps include sample data: open the app, wait a few seconds and tap <strong>Explore with sample data</strong> to try every screen with a recorded Tesla drive.</p>
+
+    <h3>Requirements</h3>
+    <p>An S3XY OBD WiFi gateway plugged into your Tesla's OBD-II port, and a phone or tablet joined to its WiFi network. The apps talk only to the gateway on the local network; no account or internet connection is needed.</p>
+
+    <footer>
+        <a href="privacy-policy.html">Privacy policy</a> · Support and contact: <a href="https://ried.cl">ried.cl</a>
+    </footer>
+</body>
+</html>
